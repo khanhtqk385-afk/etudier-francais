@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viết lại câu - Étudier Français</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>Étudier Français</h1>
+    <nav>
+      <a href="index.html">Trang chủ</a>
+      <a href="roadmap.html">Lộ trình</a>
+      <a href="vocab.html">Từ vựng</a>
+      <a href="grammar.html">Ngữ pháp</a>
+      <a href="listening.html">Nghe</a>
+      <a href="speaking.html">Speaking</a>
+      <a href="rewrite.html">Viết lại câu</a>
+      <a href="quiz.html">Quiz</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section>
+    <h2>Viết lại câu</h2>
+    <p>Các dạng: sắp xếp, phủ định, đổi thì, sửa lỗi.</p>
+
+    <article class="lesson">
+      <p><strong id="rewriteType"></strong></p>
+      <p id="rewriteQuestion"></p>
+
+      <textarea id="rewriteAnswer" rows="3"></textarea>
+
+      <button id="checkRewrite">Kiểm tra</button>
+      <button id="nextRewrite">Câu tiếp</button>
+
+      <p id="rewriteResult"></p>
+      <p id="rewriteNote"></p>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Étudier Français</p>
+  </div>
+</footer>
+
+<script src="js/rewrite.js"></script>
+</body>
+</html>
