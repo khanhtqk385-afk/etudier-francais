@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nghe - Étudier Français</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>Étudier Français</h1>
+    <nav>
+      <a href="index.html">Trang chủ</a>
+      <a href="roadmap.html">Lộ trình</a>
+      <a href="vocab.html">Từ vựng</a>
+      <a href="grammar.html">Ngữ pháp</a>
+      <a href="listening.html">Nghe</a>
+      <a href="speaking.html">Speaking</a>
+      <a href="rewrite.html">Viết lại câu</a>
+      <a href="quiz.html">Quiz</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section>
+    <h2>Luyện nghe A1</h2>
+    <p>
+      Phần này dành cho bài nghe. Audio chính thức nên được sử dụng từ tài liệu bạn có quyền.
+    </p>
+
+    <article class="lesson">
+      <h3>Bài 1: Se présenter</h3>
+      <p><strong>Nội dung:</strong> Nghe hội thoại giới thiệu.</p>
+
+      <div class="audio-placeholder">
+        <p>Khu audio sẽ được thêm sau khi có file hợp lệ.</p>
+      </div>
+
+      <h4>Câu hỏi</h4>
+      <p>1. La personne s'appelle comment ?</p>
+      <input type="text" placeholder="Trả lời bằng tiếng Pháp...">
+
+      <p>2. Où habite-t-elle ?</p>
+      <input type="text" placeholder="Trả lời bằng tiếng Pháp...">
+
+      <button id="checkListening">Kiểm tra tham khảo</button>
+      <p id="listeningResult"></p>
+
+      <h4>Transcript</h4>
+      <p>Bonjour, je m'appelle Marie.</p>
+      <p>J'habite à Hanoï.</p>
+      <p>Je suis étudiante.</p>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Étudier Français</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById("checkListening").addEventListener("click", function () {
+  document.getElementById("listeningResult").textContent =
+    "Hãy đối chiếu với transcript. Kết quả chỉ mang tính tham khảo.";
+});
+</script>
+
+</body>
+</html>
