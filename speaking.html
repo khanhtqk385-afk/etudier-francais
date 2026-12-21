@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speaking - Étudier Français</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>Étudier Français</h1>
+    <nav>
+      <a href="index.html">Trang chủ</a>
+      <a href="roadmap.html">Lộ trình</a>
+      <a href="vocab.html">Từ vựng</a>
+      <a href="grammar.html">Ngữ pháp</a>
+      <a href="listening.html">Nghe</a>
+      <a href="speaking.html">Speaking</a>
+      <a href="rewrite.html">Viết lại câu</a>
+      <a href="quiz.html">Quiz</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section>
+    <h2>Luyện Speaking</h2>
+    <p>
+      Ghi âm, nghe lại và tự đánh giá.
+      Bản web hiện tại chưa chấm chính xác từng âm.
+    </p>
+
+    <article class="lesson">
+      <h3>Câu mẫu</h3>
+      <p id="sampleSentence">Bonjour, je m'appelle Marie.</p>
+
+      <button id="speakSample">Nghe câu mẫu</button>
+      <button id="recordBtn">Bắt đầu ghi</button>
+      <button id="stopBtn">Dừng</button>
+
+      <audio id="playRecord" controls>
+
+      <h4>Tự đánh giá</h4>
+      <label>
+        <input type="checkbox">
+        Tôi đọc được câu
+      </label>
+
+      <label>
+        <input type="checkbox">
+        Tôi nghe rõ giọng mình
+      </label>
+
+      <label>
+        <input type="checkbox">
+        Tôi cần luyện lại
+      </label>
+
+      <p>Để biết chính xác sai âm nào, hãy gửi bản ghi cho người chấm hoặc dùng dịch vụ chuyên phát âm.</p>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Étudier Français</p>
+  </div>
+</footer>
+
+<script src="js/speaking.js"></script>
+</body>
+</html>
